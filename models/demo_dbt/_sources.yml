@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: ingested_data          
+    database: defaultdb
+    schema: ecommerce_manual_download             
+    tables:
+      - name: ecommerce_data           
